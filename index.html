@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>记忆翻牌游戏</title>
+    <link rel="stylesheet" href="d.css">
+</head>
+<body>
+    <div class="container">
+        <h1>记忆翻牌游戏</h1>
+        
+        <div class="game-header">
+            <div class="level-info">
+                <span class="label">当前关卡：</span>
+                <span id="currentLevel" class="value">1</span>
+            </div>
+            <div class="moves-info">
+                <span class="label">翻牌次数：</span>
+                <span id="totalMoves" class="value">0</span>
+            </div>
+            <div class="timer-info">
+                <span class="label">时间：</span>
+                <span id="timer" class="value">00:00</span>
+            </div>
+            <div class="pairs-info">
+                <span class="label">已配对：</span>
+                <span id="matchedPairs" class="value">0 / 0</span>
+            </div>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <!-- 卡牌将通过JavaScript动态生成 -->
+        </div>
+
+        <div class="game-controls">
+            <button id="startBtn" class="btn btn-primary">开始游戏</button>
+            <label class="timer-toggle">
+                <input type="checkbox" id="enableTimer"> 启用计时器
+            </label>
+        </div>
+
+        <div class="game-status" id="gameStatus">
+            <!-- 游戏状态提示 -->
+        </div>
+
+        <div class="rules">
+            <h3>游戏规则：</h3>
+            <ul>
+                <li>点击卡牌翻开，找到所有配对的卡牌</li>
+                <li>翻牌次数无限制，可以慢慢思考</li>
+                <li>找齐所有配对即可通关，自动进入下一关</li>
+                <li>关卡越高，卡牌数量越多，难度越大</li>
+            </ul>
+        </div>
+    </div>
+    <script src="m.js"></script>
+</body>
+</html>
